@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karthik Personal Finance Dashboard</title>
+<meta name="description" content="A private, single-user personal finance dashboard. Data stays on the owner's own computer and is never shared or sold.">
+<style>
+  :root { --ink:#1d1d1f; --muted:#5f6368; --line:#e3e3e0; --bg:#fafaf8; --accent:#1f6feb; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#ececea; --muted:#a3a3a0; --line:#333; --bg:#151515; --accent:#5b9dff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px 72px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+  .lead { color: var(--muted); font-size: 18px; margin: 0 0 32px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); }
+  ul { padding-left: 20px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: 14px; margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Karthik Personal Finance Dashboard</h1>
+  <p class="lead">A private, single-user app for tracking the owner's own spending, debt and net worth. It is not a public service and does not accept sign-ups.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Shows monthly spending by category and store, and month-on-month trends.</li>
+    <li>Tracks credit card balances, due dates and interest rates to plan debt payoff.</li>
+    <li>Tracks investment and retirement account balances to show net worth over time.</li>
+  </ul>
+
+  <h2>Who uses it</h2>
+  <p>Only the owner. The app connects the owner's own bank, credit card and investment accounts through <a href="https://plaid.com">Plaid</a>. No other person's data is collected.</p>
+
+  <h2>Data it reads</h2>
+  <ul>
+    <li>Account names and balances</li>
+    <li>Transactions (date, amount, merchant, category)</li>
+    <li>Credit card balances, minimum payments, due dates and APRs</li>
+    <li>Investment holdings and investment transactions</li>
+  </ul>
+  <p>It does not use account and routing numbers to move money, and it cannot make payments, transfers or trades.</p>
+
+  <h2>Privacy and security</h2>
+  <ul>
+    <li>All data is stored only on the owner's own computer, which uses full-disk encryption.</li>
+    <li>Access keys from Plaid are kept in the operating system's secure keychain.</li>
+    <li>Data travels only over encrypted (TLS) connections.</li>
+    <li>The app is not exposed to the internet.</li>
+    <li>Data is never sold, shared with third parties, or used for advertising.</li>
+  </ul>
+
+  <h2>Keeping and deleting data</h2>
+  <p>Data is kept only as long as the owner wants it for personal tracking. Removing a bank in the app deletes its data and revokes Plaid's access. Connections can also be managed or removed at <a href="https://my.plaid.com">my.plaid.com</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this app or its data practices: <a href="mailto:aarkay89@gmail.com">aarkay89@gmail.com</a></p>
+
+  <footer>Last updated December 13, 2026.</footer>
+</main>
+</body>
+</html>
